@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# CMake / Ninja / IDE
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+.cache/
+.vscode/
+.vs/
+.idea/
+
+# Secrets & OS
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
