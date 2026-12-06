@@ -13,4 +13,4 @@ std::string format_greeting(std::string_view target) {
     return std::string("Hello from <PROJECT_NAME>, ") + std::string(target) + "!";
 }
 
-}  // namespace project_core
+} // namespace project_core

@@ -9,4 +9,4 @@ namespace project_core {
 /// @throws std::invalid_argument if `target` is empty.
 std::string format_greeting(std::string_view target);
 
-}  // namespace project_core
+} // namespace project_core
