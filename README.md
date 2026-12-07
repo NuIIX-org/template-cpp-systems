@@ -1,6 +1,11 @@
 # <PROJECT_NAME>
 
-> Modern C++20 systems project built with CMake, Ninja, and GoogleTest.
+[![C++ CI](https://github.com/NuIIX-org/template-cpp-systems/actions/workflows/ci.yml/badge.svg)](https://github.com/NuIIX-org/template-cpp-systems/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/NuIIX-org/template-cpp-systems/actions/workflows/codeql.yml/badge.svg)](https://github.com/NuIIX-org/template-cpp-systems/actions/workflows/codeql.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/NuIIX-org/template-cpp-systems)
+
+> Modern C++20 systems project built with CMake, Ninja, GoogleTest, `.clang-format`, `.clang-tidy`, `CodeQL`, and DevContainers.
 
 ---
 
