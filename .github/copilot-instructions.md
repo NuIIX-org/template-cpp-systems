@@ -13,3 +13,5 @@ Follow [`AGENTS.md`](../AGENTS.md), [`CODE_STYLE.md`](../CODE_STYLE.md), and [`T
    - Check for data races, unguarded shared state, unnecessary copies in hot paths, and missing `noexcept` / `const` qualifiers.
 4. **Testing & Governance:**
    - Verify GoogleTest unit tests in `tests/` cover new paths and error cases, and `docs/adr/` is updated for interface/architecture changes.
+5. **BYOK & External Provider Model Sync:**
+   - Where BYOK or external providers are used, verify startup/pre-load logic queries every integrated provider to actualize available models dynamically (no hardcoded-only catalogs) and exposes the full model list per provider for user selection.
